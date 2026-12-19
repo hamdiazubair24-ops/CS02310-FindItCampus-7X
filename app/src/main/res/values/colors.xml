@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="campus_green">#176B52</color>
+    <color name="campus_green_dark">#104D3C</color>
+    <color name="campus_mint">#DDF3E8</color>
+    <color name="campus_background">#F5FAF6</color>
+    <color name="campus_card">#FFFFFF</color>
+    <color name="campus_text">#20352D</color>
+    <color name="campus_muted">#718078</color>
+    <color name="campus_gold">#F2B84B</color>
+    <color name="lost_red">#C64D4D</color>
+    <color name="found_green">#24845F</color>
+</resources>

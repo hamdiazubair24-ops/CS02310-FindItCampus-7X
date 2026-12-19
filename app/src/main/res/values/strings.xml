@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Find It Campus</string>
+    <string name="logo_description">Find It Campus logo</string>
+    <string name="menu_account">My account</string>
+    <string name="menu_feedback">Feedback</string>
+    <string name="menu_refresh">Refresh list</string>
+    <string name="menu_logout">Log out</string>
+
+    <string-array name="type_filter_options">
+        <item>All</item>
+        <item>Lost</item>
+        <item>Found</item>
+    </string-array>
+
+    <string-array name="category_filter_options">
+        <item>All</item>
+        <item>Electronics</item>
+        <item>Accessories</item>
+        <item>Study Materials</item>
+        <item>Personal Items</item>
+        <item>Other</item>
+    </string-array>
+</resources>

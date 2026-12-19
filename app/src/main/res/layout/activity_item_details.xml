@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/campus_background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <androidx.appcompat.widget.Toolbar
+            android:theme="@style/ThemeOverlay.MaterialComponents.Dark.ActionBar"
+            android:id="@+id/toolbarDetails"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="@color/campus_green"
+            android:title="Item details"
+            android:titleTextColor="@android:color/white" />
+
+        <ImageView
+            android:id="@+id/imageDetail"
+            android:layout_width="match_parent"
+            android:layout_height="240dp"
+            android:layout_margin="16dp"
+            android:contentDescription="Photo of the reported item"
+            android:scaleType="centerCrop"
+            android:src="@drawable/item_card" />
+
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginEnd="12dp"
+            android:scrollbars="horizontal">
+            <LinearLayout
+                android:id="@+id/detailPhotosContainer"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal" />
+        </HorizontalScrollView>
+
+        <TextView
+            android:id="@+id/textDetailName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:text="Item name"
+            android:textColor="@color/campus_text"
+            android:textSize="25sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/textDetailType"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="20dp"
+            android:paddingTop="8dp"
+            android:paddingEnd="20dp"
+            android:text="Type"
+            android:textColor="@color/campus_green"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/textDetailStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="20dp"
+            android:paddingTop="6dp"
+            android:paddingEnd="20dp"
+            android:text="Status"
+            android:textColor="@color/campus_text"
+            android:textSize="15sp" />
+
+        <TextView
+            android:id="@+id/textDetailCategory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="20dp"
+            android:layout_marginTop="6dp"
+            android:paddingEnd="20dp"
+            android:text="Category"
+            android:textColor="@color/campus_text"
+            android:textSize="15sp" />
+
+        <TextView
+            android:id="@+id/textDetailLocation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="20dp"
+            android:layout_marginTop="6dp"
+            android:paddingEnd="20dp"
+            android:text="Location"
+            android:textColor="@color/campus_text"
+            android:textSize="15sp" />
+
+        <TextView
+            android:id="@+id/textDetailDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="20dp"
+            android:layout_marginTop="6dp"
+            android:paddingEnd="20dp"
+            android:text="Date"
+            android:textColor="@color/campus_text"
+            android:textSize="15sp" />
+
+        <TextView
+            android:id="@+id/textDetailTime"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="20dp"
+            android:layout_marginTop="6dp"
+            android:paddingEnd="20dp"
+            android:text="Time"
+            android:textColor="@color/campus_text"
+            android:textSize="15sp" />
+
+        <TextView
+            android:id="@+id/textDetailDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="20dp"
+            android:layout_marginTop="12dp"
+            android:paddingEnd="20dp"
+            android:text="Description"
+            android:textColor="@color/campus_text"
+            android:textSize="15sp" />
+
+        <TextView
+            android:id="@+id/textDetailContact"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="20dp"
+            android:layout_marginTop="12dp"
+            android:paddingEnd="20dp"
+            android:text="Contact"
+            android:textColor="@color/campus_text"
+            android:textSize="15sp" />
+
+        <TextView
+            android:id="@+id/textDetailOwner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="20dp"
+            android:layout_marginTop="6dp"
+            android:paddingEnd="20dp"
+            android:text="Reported by"
+            android:textColor="@color/campus_muted"
+            android:textSize="14sp" />
+
+        <Button
+            android:id="@+id/buttonIReceivedItem"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="18dp"
+            android:layout_marginEnd="20dp"
+            android:backgroundTint="@color/campus_mint"
+            android:text="I found this item"
+            android:textAllCaps="false"
+            android:textColor="@color/campus_green_dark" />
+
+        <Button
+            android:id="@+id/buttonEditItem"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginEnd="20dp"
+            android:backgroundTint="@color/campus_green"
+            android:text="Edit my report"
+            android:textAllCaps="false"
+            android:textColor="@android:color/white" />
+
+        <Button
+            android:id="@+id/buttonResolveItem"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginEnd="20dp"
+            android:backgroundTint="@color/campus_mint"
+            android:text="Item returned / received"
+            android:textAllCaps="false"
+            android:textColor="@color/campus_green_dark" />
+
+        <Button
+            android:id="@+id/buttonDeleteItem"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginEnd="20dp"
+            android:layout_marginBottom="24dp"
+            android:backgroundTint="#F7DDDD"
+            android:text="Delete my report"
+            android:textAllCaps="false"
+            android:textColor="@color/lost_red" />
+
+    </LinearLayout>
+</ScrollView>

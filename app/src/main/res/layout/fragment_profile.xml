@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/campus_background">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Your profile"
+            android:textColor="@color/campus_green_dark"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+        <TextView
+            android:id="@+id/textProfileName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Campus user"
+            android:textColor="@color/campus_text"
+            android:textSize="20sp" />
+        <TextView
+            android:id="@+id/textProfileEmail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:textColor="@color/campus_muted"
+            android:textSize="16sp" />
+        <Switch
+            android:id="@+id/switchNotifications"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Enable notifications"
+            android:textColor="@color/campus_text" />
+        <Button
+            android:id="@+id/buttonProfileFeedback"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="18dp"
+            android:backgroundTint="@color/campus_green"
+            android:text="Give feedback"
+            android:textAllCaps="false"
+            android:textColor="@android:color/white" />
+        <Button
+            android:id="@+id/buttonProfileLogout"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="@color/campus_mint"
+            android:text="Log out"
+            android:textAllCaps="false"
+            android:textColor="@color/campus_green_dark" />
+    </LinearLayout>
+</ScrollView>

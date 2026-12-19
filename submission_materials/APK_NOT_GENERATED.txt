@@ -1,0 +1,3 @@
+APK NOT INCLUDED YET
+
+The source project has been updated, but this environment could not complete Gradle sync/build because the Gradle 9.6.0 distribution host was unreachable. Open the project in Android Studio with internet access, sync, run the app, complete the two-account Firebase tests, then generate and include the APK. Do not treat this source ZIP as a tested APK submission.

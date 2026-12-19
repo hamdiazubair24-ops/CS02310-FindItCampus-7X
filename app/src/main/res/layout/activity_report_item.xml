@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/campus_background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <androidx.appcompat.widget.Toolbar
+            android:theme="@style/ThemeOverlay.MaterialComponents.Dark.ActionBar"
+            android:id="@+id/toolbarReport"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="@color/campus_green"
+            android:title="Report an item"
+            android:titleTextColor="@android:color/white" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp">
+
+            <TextView
+                android:id="@+id/textNoPhoto"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="72dp"
+                android:padding="12dp"
+                android:gravity="center"
+                android:background="@drawable/bg_input"
+                android:text="No photo selected (optional)"
+                android:textColor="@color/campus_muted"
+                android:textSize="15sp" />
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <LinearLayout
+                    android:id="@+id/selectedPhotosContainer"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal" />
+            </HorizontalScrollView>
+
+            <Button
+                android:id="@+id/buttonChoosePhoto"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="8dp"
+                android:backgroundTint="@color/campus_mint"
+                android:text="Add photos from gallery (up to 5)"
+                android:textAllCaps="false"
+                android:textColor="@color/campus_green_dark" />
+
+            <Button
+                android:id="@+id/buttonTakePhoto"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="12dp"
+                android:backgroundTint="@color/campus_mint"
+                android:text="Take a photo"
+                android:textAllCaps="false"
+                android:textColor="@color/campus_green_dark" />
+
+            <EditText
+                android:id="@+id/editImageUrl"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:layout_marginBottom="8dp"
+                android:background="@drawable/bg_input"
+                android:hint="Or paste an image link (optional)"
+                android:inputType="textUri"
+                android:padding="14dp" />
+
+            <Button
+                android:id="@+id/buttonPreviewImageUrl"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:layout_marginBottom="12dp"
+                android:backgroundTint="@color/campus_mint"
+                android:text="Add photo from link"
+                android:textAllCaps="false"
+                android:textColor="@color/campus_green_dark" />
+
+            <EditText
+                android:id="@+id/editItemName"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:layout_marginBottom="10dp"
+                android:background="@drawable/bg_input"
+                android:hint="Item name"
+                android:inputType="textCapSentences"
+                android:padding="14dp" />
+
+            <Spinner
+                android:id="@+id/spinnerItemType"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginBottom="10dp" />
+
+            <Spinner
+                android:id="@+id/spinnerItemCategory"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginBottom="10dp" />
+
+            <EditText
+                android:id="@+id/editItemLocation"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:layout_marginBottom="10dp"
+                android:background="@drawable/bg_input"
+                android:hint="Where was it lost or found?"
+                android:inputType="textCapSentences"
+                android:padding="14dp" />
+
+            <Button
+                android:id="@+id/buttonChooseDate"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginBottom="8dp"
+                android:backgroundTint="@color/campus_mint"
+                android:text="Choose date"
+                android:textAllCaps="false"
+                android:textColor="@color/campus_green_dark" />
+
+            <Button
+                android:id="@+id/buttonChooseTime"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginBottom="10dp"
+                android:backgroundTint="@color/campus_mint"
+                android:text="Choose time"
+                android:textAllCaps="false"
+                android:textColor="@color/campus_green_dark" />
+
+            <EditText
+                android:id="@+id/editItemDescription"
+                android:layout_width="match_parent"
+                android:layout_height="100dp"
+                android:layout_marginBottom="10dp"
+                android:background="@drawable/bg_input"
+                android:gravity="top"
+                android:hint="Description and identifying details"
+                android:inputType="textCapSentences|textMultiLine"
+                android:padding="14dp" />
+
+            <EditText
+                android:id="@+id/editContact"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:layout_marginBottom="4dp"
+                android:background="@drawable/bg_input"
+                android:hint="Contact email (optional)"
+                android:inputType="textEmailAddress"
+                android:padding="14dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="14dp"
+                android:text="Your account email is used if you leave this blank."
+                android:textColor="@color/campus_muted"
+                android:textSize="12sp" />
+
+            <Button
+                android:id="@+id/buttonSubmitItem"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:backgroundTint="@color/campus_green"
+                android:text="Save report"
+                android:textAllCaps="false"
+                android:textColor="@android:color/white" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

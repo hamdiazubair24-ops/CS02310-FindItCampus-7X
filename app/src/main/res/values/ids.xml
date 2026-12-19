@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="menu_account" type="id" />
+    <item name="menu_feedback" type="id" />
+    <item name="menu_refresh" type="id" />
+    <item name="menu_logout" type="id" />
+</resources>
