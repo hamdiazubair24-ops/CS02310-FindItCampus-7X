@@ -10,6 +10,7 @@ A native Android application built with **Java and XML**. Students can report lo
 - Instructor: Sir Abdul Hanan
 - Team members and SAP IDs: Hamdia Zubair, Sadia Anjum
 - Public GitHub repository: https://github.com/hamdiazubair24-ops/CS02310-FindItCampus-7X.git
+                            https://github.com/sadia963-gif/FindItCampus
 
 
 ## Main features
