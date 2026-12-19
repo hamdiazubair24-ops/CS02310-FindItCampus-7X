@@ -6,12 +6,11 @@ A native Android application built with **Java and XML**. Students can report lo
 
 - Course: Mobile Application Development (CS02310)
 - App: FindIt Campus
-- Section: **[ADD SECTION]**
-- Instructor: **[ADD INSTRUCTOR NAME]**
-- Team members and SAP IDs: **[ADD ALL TEAM MEMBERS AND SAP IDs]**
-- Public GitHub repository: **[ADD PUBLIC REPOSITORY URL]**
+- Section: X
+- Instructor: Sir Abdul Hanan
+- Team members and SAP IDs: Hamdia Zubair, Sadia Anjum
+- Public GitHub repository: https://github.com/hamdiazubair24-ops/CS02310-FindItCampus-7X.git
 
-> Replace every square-bracket placeholder before submitting. Do not invent team details or a GitHub link.
 
 ## Main features
 
